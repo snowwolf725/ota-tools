@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OTA 解包工具</string>
+    <string name="permission_needed">尚未授予「所有文件访问权」，点此前往设置（读取压缩包与写入 /sdcard 需要）</string>
+    <string name="start_extract">开始解包</string>
+    <string name="start_extract_incremental">开始解包（先解底包，再套用增量包）</string>
+    <string name="cancel_extract">取消解包</string>
+    <string name="log_title">执行记录</string>
+    <string name="tab_full">全量包解包</string>
+    <string name="tab_incremental">增量包解包</string>
+    <string name="side_full">全量包</string>
+    <string name="side_base">底包</string>
+    <string name="side_incremental">增量包</string>
+    <string name="pick_full_archive">选择全量包压缩包</string>
+    <string name="pick_base_archive">选择底包压缩包</string>
+    <string name="pick_base_folder">或选择底包文件夹（img）</string>
+    <string name="pick_incremental_archive">选择增量包压缩包</string>
+    <string name="no_file_selected">尚未选择文件</string>
+    <string name="no_base_selected">尚未选择底包</string>
+    <string name="no_incremental_selected">尚未选择增量包</string>
+    <string name="output_dir_label">输出目录（默认 /sdcard/ota_extractor/&lt;压缩包名&gt;）</string>
+    <string name="base_output_label">底包镜像输出目录（默认 /sdcard/ota_extractor/&lt;底包名&gt;）</string>
+    <string name="incremental_output_label">增量包镜像输出目录（默认 /sdcard/ota_extractor/&lt;增量包名&gt;）</string>
+    <string name="folder_path_failed_log">无法获取所选文件夹的实际路径，请选择内部存储空间中的文件夹。</string>
+    <string name="folder_path_failed">无法获取文件夹路径</string>
+    <string name="folder_no_img_log">所选文件夹 %1$s 内没有 .img 文件，未采用。</string>
+    <string name="folder_no_img">文件夹内没有 .img 文件</string>
+    <string name="folder_name_count">%1$s（文件夹，%2$d 个 img）</string>
+    <string name="folder_mode_log">底包改用文件夹 %1$s（%2$d 个 img），解包时跳过底包解压缩。</string>
+    <string name="file_path_failed_log">无法获取所选文件的实际路径（%1$s）。请将压缩包放在内部存储空间后再选一次。</string>
+    <string name="file_path_failed">无法获取文件路径</string>
+    <string name="pick_full_first">请先选择全量包压缩包</string>
+    <string name="output_empty">输出目录不可空白</string>
+    <string name="incremental_output_empty">增量包输出目录不可空白</string>
+    <string name="pick_base_incremental_first">请先选择底包（压缩包或文件夹）与增量包压缩包</string>
+    <string name="same_output_log">底包与增量包输出目录相同，底包改存到 %1$s</string>
+    <string name="step_full">全量包解包</string>
+    <string name="step_base">解压缩底包</string>
+    <string name="step_incremental">套用增量包</string>
+    <string name="already_running">已有解包作业进行中</string>
+    <string name="grant_permission_first">请先授予「所有文件访问权」</string>
+    <string name="cancelled_by_user">用户取消，正在停止…</string>
+    <string name="already_running_ignore">已有解包作业进行中，忽略新的要求。</string>
+    <string name="extracting">OTA 解包进行中…</string>
+    <string name="cancelled">已取消</string>
+    <string name="all_done">全部完成，镜像已输出到 %1$s</string>
+    <string name="failed">失败：%1$s</string>
+    <string name="log_archive">压缩包：%1$s</string>
+    <string name="file_not_found">找不到文件：%1$s</string>
+    <string name="mkdir_failed">无法创建输出目录：%1$s（请确认已授予「所有文件访问权」）</string>
+    <string name="log_output_dir">输出目录：%1$s</string>
+    <string name="log_base_dir">底包镜像目录：%1$s</string>
+    <string name="log_raw_payload">文件本身就是 payload.bin，offset=0</string>
+    <string name="log_payload_stored">在压缩包内找到 %1$s（未压缩，offset=%2$d，大小 %3$d bytes）</string>
+    <string name="log_payload_deflated">在压缩包内找到 %1$s（压缩方式 %2$d），先解出 payload.bin 到暂存文件…</string>
+    <string name="log_extracted_mb">  已解出 %1$d MB</string>
+    <string name="log_payload_extracted">payload.bin 已解出（%1$d bytes）</string>
+    <string name="binary_not_found">找不到内置的 ota_extractor 执行文件：%1$s</string>
+    <string name="log_run">执行：%1$s</string>
+    <string name="step_failed">%1$s 失败（ota_extractor 结束码 %2$d）</string>
+    <string name="step_done">%1$s 完成。</string>
+    <string name="no_img_output">（输出目录内没有 .img 文件）</string>
+    <string name="produced_images">产生的镜像（%1$d 个）：</string>
+    <string name="channel_name">OTA 解包</string>
+</resources>

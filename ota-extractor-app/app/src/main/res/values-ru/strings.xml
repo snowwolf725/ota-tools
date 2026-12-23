@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OTA Extractor</string>
+    <string name="permission_needed">Доступ ко всем файлам не предоставлен. Нажмите, чтобы открыть настройки (нужен для чтения архивов и записи в /sdcard)</string>
+    <string name="start_extract">Начать распаковку</string>
+    <string name="start_extract_incremental">Начать распаковку (сначала базовый, затем инкрементный)</string>
+    <string name="cancel_extract">Отменить распаковку</string>
+    <string name="log_title">Журнал выполнения</string>
+    <string name="tab_full">Полный пакет</string>
+    <string name="tab_incremental">Инкрементный</string>
+    <string name="side_full">Полный</string>
+    <string name="side_base">Базовый</string>
+    <string name="side_incremental">Инкр.</string>
+    <string name="pick_full_archive">Выбрать архив полного пакета</string>
+    <string name="pick_base_archive">Выбрать базовый архив</string>
+    <string name="pick_base_folder">Или выбрать папку базовых образов (img)</string>
+    <string name="pick_incremental_archive">Выбрать инкрементный архив</string>
+    <string name="no_file_selected">Файл не выбран</string>
+    <string name="no_base_selected">Базовый пакет не выбран</string>
+    <string name="no_incremental_selected">Инкрементный пакет не выбран</string>
+    <string name="output_dir_label">Каталог вывода (по умолчанию /sdcard/ota_extractor/&lt;имя архива&gt;)</string>
+    <string name="base_output_label">Каталог вывода базовых образов (по умолчанию /sdcard/ota_extractor/&lt;имя базового&gt;)</string>
+    <string name="incremental_output_label">Каталог вывода инкрементных образов (по умолчанию /sdcard/ota_extractor/&lt;имя инкрементного&gt;)</string>
+    <string name="folder_path_failed_log">Не удалось определить путь выбранной папки. Выберите папку во внутреннем хранилище.</string>
+    <string name="folder_path_failed">Не удалось определить путь папки</string>
+    <string name="folder_no_img_log">В выбранной папке %1$s нет файлов .img; не используется.</string>
+    <string name="folder_no_img">В папке нет файлов .img</string>
+    <string name="folder_name_count">%1$s (папка, образов: %2$d)</string>
+    <string name="folder_mode_log">Базовый пакет заменён папкой %1$s (образов: %2$d); распаковка базового будет пропущена.</string>
+    <string name="file_path_failed_log">Не удалось определить путь выбранного файла (%1$s). Поместите архив во внутреннее хранилище и выберите снова.</string>
+    <string name="file_path_failed">Не удалось определить путь файла</string>
+    <string name="pick_full_first">Сначала выберите архив полного пакета</string>
+    <string name="output_empty">Каталог вывода не должен быть пустым</string>
+    <string name="incremental_output_empty">Каталог вывода инкрементного пакета не должен быть пустым</string>
+    <string name="pick_base_incremental_first">Сначала выберите базовый пакет (архив или папку) и инкрементный архив</string>
+    <string name="same_output_log">Каталоги вывода базового и инкрементного пакетов совпадают; базовый будет сохранён в %1$s</string>
+    <string name="step_full">Распаковка полного пакета</string>
+    <string name="step_base">Распаковка базового пакета</string>
+    <string name="step_incremental">Применение инкрементного пакета</string>
+    <string name="already_running">Распаковка уже выполняется</string>
+    <string name="grant_permission_first">Сначала предоставьте доступ ко всем файлам</string>
+    <string name="cancelled_by_user">Отменено пользователем, остановка…</string>
+    <string name="already_running_ignore">Распаковка уже выполняется; новый запрос игнорируется.</string>
+    <string name="extracting">Идёт распаковка OTA…</string>
+    <string name="cancelled">Отменено</string>
+    <string name="all_done">Готово. Образы записаны в %1$s</string>
+    <string name="failed">Ошибка: %1$s</string>
+    <string name="log_archive">Архив: %1$s</string>
+    <string name="file_not_found">Файл не найден: %1$s</string>
+    <string name="mkdir_failed">Не удалось создать каталог вывода: %1$s (проверьте доступ ко всем файлам)</string>
+    <string name="log_output_dir">Каталог вывода: %1$s</string>
+    <string name="log_base_dir">Каталог базовых образов: %1$s</string>
+    <string name="log_raw_payload">Файл сам является payload.bin, offset=0</string>
+    <string name="log_payload_stored">Найден %1$s в архиве (без сжатия, offset=%2$d, размер %3$d байт)</string>
+    <string name="log_payload_deflated">Найден %1$s в архиве (метод сжатия %2$d); payload.bin извлекается во временный файл…</string>
+    <string name="log_extracted_mb">  Извлечено %1$d МБ</string>
+    <string name="log_payload_extracted">payload.bin извлечён (%1$d байт)</string>
+    <string name="binary_not_found">Встроенный бинарный файл ota_extractor не найден: %1$s</string>
+    <string name="log_run">Выполнение: %1$s</string>
+    <string name="step_failed">%1$s: ошибка (код завершения ota_extractor %2$d)</string>
+    <string name="step_done">%1$s: готово.</string>
+    <string name="no_img_output">(В каталоге вывода нет файлов .img)</string>
+    <string name="produced_images">Созданные образы (%1$d):</string>
+    <string name="channel_name">Распаковка OTA</string>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مستخرج OTA</string>
+    <string name="permission_needed">لم يتم منح الوصول إلى جميع الملفات. اضغط لفتح الإعدادات (يلزم لقراءة الأرشيفات والكتابة إلى /sdcard)</string>
+    <string name="start_extract">بدء الاستخراج</string>
+    <string name="start_extract_incremental">بدء الاستخراج (الأساسي أولاً ثم التزايدي)</string>
+    <string name="cancel_extract">إلغاء الاستخراج</string>
+    <string name="log_title">سجل التنفيذ</string>
+    <string name="tab_full">الحزمة الكاملة</string>
+    <string name="tab_incremental">التزايدي</string>
+    <string name="side_full">كامل</string>
+    <string name="side_base">الأساسي</string>
+    <string name="side_incremental">تزايدي</string>
+    <string name="pick_full_archive">اختر أرشيف الحزمة الكاملة</string>
+    <string name="pick_base_archive">اختر الأرشيف الأساسي</string>
+    <string name="pick_base_folder">أو اختر مجلد الأساسي (img)</string>
+    <string name="pick_incremental_archive">اختر الأرشيف التزايدي</string>
+    <string name="no_file_selected">لم يتم اختيار ملف</string>
+    <string name="no_base_selected">لم يتم اختيار الأساسي</string>
+    <string name="no_incremental_selected">لم يتم اختيار التزايدي</string>
+    <string name="output_dir_label">مجلد الإخراج (الافتراضي /sdcard/ota_extractor/&lt;اسم الأرشيف&gt;)</string>
+    <string name="base_output_label">مجلد إخراج صور الأساسي (الافتراضي /sdcard/ota_extractor/&lt;اسم الأساسي&gt;)</string>
+    <string name="incremental_output_label">مجلد إخراج صور التزايدي (الافتراضي /sdcard/ota_extractor/&lt;اسم التزايدي&gt;)</string>
+    <string name="folder_path_failed_log">تعذر تحديد مسار المجلد المحدد. اختر مجلدًا في التخزين الداخلي.</string>
+    <string name="folder_path_failed">تعذر تحديد مسار المجلد</string>
+    <string name="folder_no_img_log">المجلد المحدد %1$s لا يحتوي على ملفات .img؛ لن يُستخدم.</string>
+    <string name="folder_no_img">لا توجد ملفات .img في المجلد</string>
+    <string name="folder_name_count">%1$s (مجلد، %2$d صورة)</string>
+    <string name="folder_mode_log">تم تبديل الأساسي إلى المجلد %1$s (%2$d صورة)؛ سيتم تخطي استخراج الأساسي.</string>
+    <string name="file_path_failed_log">تعذر تحديد مسار الملف المحدد (%1$s). ضع الأرشيف في التخزين الداخلي واختره مجددًا.</string>
+    <string name="file_path_failed">تعذر تحديد مسار الملف</string>
+    <string name="pick_full_first">اختر أرشيف الحزمة الكاملة أولاً</string>
+    <string name="output_empty">يجب ألا يكون مجلد الإخراج فارغًا</string>
+    <string name="incremental_output_empty">يجب ألا يكون مجلد إخراج التزايدي فارغًا</string>
+    <string name="pick_base_incremental_first">اختر الأساسي (أرشيف أو مجلد) وأرشيف التزايدي أولاً</string>
+    <string name="same_output_log">مجلدا إخراج الأساسي والتزايدي متماثلان؛ سيُحفظ الأساسي في %1$s</string>
+    <string name="step_full">استخراج الحزمة الكاملة</string>
+    <string name="step_base">استخراج الحزمة الأساسية</string>
+    <string name="step_incremental">تطبيق الحزمة التزايدية</string>
+    <string name="already_running">الاستخراج جارٍ بالفعل</string>
+    <string name="grant_permission_first">امنح الوصول إلى جميع الملفات أولاً</string>
+    <string name="cancelled_by_user">ألغاه المستخدم، جارٍ الإيقاف…</string>
+    <string name="already_running_ignore">الاستخراج جارٍ بالفعل؛ يتم تجاهل الطلب الجديد.</string>
+    <string name="extracting">جارٍ استخراج OTA…</string>
+    <string name="cancelled">تم الإلغاء</string>
+    <string name="all_done">اكتمل الكل. كُتبت الصور إلى %1$s</string>
+    <string name="failed">فشل: %1$s</string>
+    <string name="log_archive">الأرشيف: %1$s</string>
+    <string name="file_not_found">الملف غير موجود: %1$s</string>
+    <string name="mkdir_failed">تعذر إنشاء مجلد الإخراج: %1$s (تحقق من الوصول إلى جميع الملفات)</string>
+    <string name="log_output_dir">مجلد الإخراج: %1$s</string>
+    <string name="log_base_dir">مجلد صور الأساسي: %1$s</string>
+    <string name="log_raw_payload">الملف هو payload.bin نفسه، offset=0</string>
+    <string name="log_payload_stored">تم العثور على %1$s في الأرشيف (بدون ضغط، offset=%2$d، الحجم %3$d بايت)</string>
+    <string name="log_payload_deflated">تم العثور على %1$s في الأرشيف (طريقة الضغط %2$d)؛ جارٍ استخراج payload.bin إلى ملف مؤقت…</string>
+    <string name="log_extracted_mb">  تم استخراج %1$d ميغابايت</string>
+    <string name="log_payload_extracted">تم استخراج payload.bin (%1$d بايت)</string>
+    <string name="binary_not_found">لم يتم العثور على ملف ota_extractor المدمج: %1$s</string>
+    <string name="log_run">تشغيل: %1$s</string>
+    <string name="step_failed">فشل %1$s (رمز خروج ota_extractor %2$d)</string>
+    <string name="step_done">اكتمل %1$s.</string>
+    <string name="no_img_output">(لا توجد ملفات .img في مجلد الإخراج)</string>
+    <string name="produced_images">الصور المنتجة (%1$d):</string>
+    <string name="channel_name">استخراج OTA</string>
+</resources>

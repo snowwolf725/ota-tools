@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OTA 展開ツール</string>
+    <string name="permission_needed">「すべてのファイルへのアクセス」が許可されていません。タップして設定を開く（アーカイブの読み取りと /sdcard への書き込みに必要）</string>
+    <string name="start_extract">展開開始</string>
+    <string name="start_extract_incremental">展開開始（ベースの後に増分を適用）</string>
+    <string name="cancel_extract">展開をキャンセル</string>
+    <string name="log_title">実行ログ</string>
+    <string name="tab_full">フルパッケージ</string>
+    <string name="tab_incremental">増分パッケージ</string>
+    <string name="side_full">フル</string>
+    <string name="side_base">ベース</string>
+    <string name="side_incremental">増分</string>
+    <string name="pick_full_archive">フルパッケージのアーカイブを選択</string>
+    <string name="pick_base_archive">ベースアーカイブを選択</string>
+    <string name="pick_base_folder">またはベースフォルダ（img）を選択</string>
+    <string name="pick_incremental_archive">増分アーカイブを選択</string>
+    <string name="no_file_selected">ファイル未選択</string>
+    <string name="no_base_selected">ベース未選択</string>
+    <string name="no_incremental_selected">増分未選択</string>
+    <string name="output_dir_label">出力ディレクトリ（既定 /sdcard/ota_extractor/&lt;アーカイブ名&gt;）</string>
+    <string name="base_output_label">ベースイメージ出力ディレクトリ（既定 /sdcard/ota_extractor/&lt;ベース名&gt;）</string>
+    <string name="incremental_output_label">増分イメージ出力ディレクトリ（既定 /sdcard/ota_extractor/&lt;増分名&gt;）</string>
+    <string name="folder_path_failed_log">選択したフォルダのパスを取得できません。内部ストレージのフォルダを選択してください。</string>
+    <string name="folder_path_failed">フォルダのパスを取得できません</string>
+    <string name="folder_no_img_log">選択したフォルダ %1$s に .img ファイルがないため使用しません。</string>
+    <string name="folder_no_img">フォルダに .img ファイルがありません</string>
+    <string name="folder_name_count">%1$s（フォルダ、img %2$d 個）</string>
+    <string name="folder_mode_log">ベースをフォルダ %1$s（img %2$d 個）に変更。ベース展開はスキップされます。</string>
+    <string name="file_path_failed_log">選択したファイルのパスを取得できません（%1$s）。アーカイブを内部ストレージに置いて選び直してください。</string>
+    <string name="file_path_failed">ファイルのパスを取得できません</string>
+    <string name="pick_full_first">先にフルパッケージのアーカイブを選択してください</string>
+    <string name="output_empty">出力ディレクトリは空にできません</string>
+    <string name="incremental_output_empty">増分出力ディレクトリは空にできません</string>
+    <string name="pick_base_incremental_first">先にベース（アーカイブまたはフォルダ）と増分アーカイブを選択してください</string>
+    <string name="same_output_log">ベースと増分の出力ディレクトリが同じため、ベースは %1$s に保存します</string>
+    <string name="step_full">フルパッケージ展開</string>
+    <string name="step_base">ベースパッケージ展開</string>
+    <string name="step_incremental">増分パッケージ適用</string>
+    <string name="already_running">展開作業が既に実行中です</string>
+    <string name="grant_permission_first">先に「すべてのファイルへのアクセス」を許可してください</string>
+    <string name="cancelled_by_user">ユーザーによりキャンセル、停止中…</string>
+    <string name="already_running_ignore">展開作業が実行中のため、新しい要求を無視します。</string>
+    <string name="extracting">OTA 展開中…</string>
+    <string name="cancelled">キャンセルされました</string>
+    <string name="all_done">完了。イメージは %1$s に出力されました</string>
+    <string name="failed">失敗：%1$s</string>
+    <string name="log_archive">アーカイブ：%1$s</string>
+    <string name="file_not_found">ファイルが見つかりません：%1$s</string>
+    <string name="mkdir_failed">出力ディレクトリを作成できません：%1$s（すべてのファイルへのアクセスを確認）</string>
+    <string name="log_output_dir">出力ディレクトリ：%1$s</string>
+    <string name="log_base_dir">ベースイメージディレクトリ：%1$s</string>
+    <string name="log_raw_payload">ファイル自体が payload.bin です、offset=0</string>
+    <string name="log_payload_stored">アーカイブ内に %1$s が見つかりました（無圧縮、offset=%2$d、サイズ %3$d bytes）</string>
+    <string name="log_payload_deflated">アーカイブ内に %1$s が見つかりました（圧縮方式 %2$d）。payload.bin を一時ファイルに展開中…</string>
+    <string name="log_extracted_mb">  %1$d MB 展開済み</string>
+    <string name="log_payload_extracted">payload.bin 展開完了（%1$d bytes）</string>
+    <string name="binary_not_found">内蔵 ota_extractor バイナリが見つかりません：%1$s</string>
+    <string name="log_run">実行：%1$s</string>
+    <string name="step_failed">%1$s 失敗（ota_extractor 終了コード %2$d）</string>
+    <string name="step_done">%1$s 完了。</string>
+    <string name="no_img_output">（出力ディレクトリに .img ファイルがありません）</string>
+    <string name="produced_images">生成されたイメージ（%1$d 個）：</string>
+    <string name="channel_name">OTA 展開</string>
+</resources>

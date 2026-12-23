@@ -1,0 +1,17 @@
+[package]
+name = "ota-tools"
+version = "0.2.0"
+edition = "2021"
+description = "Rust rewrite of AOSP update_engine ota_extractor plus ota_assistant: extract and verify partition images from an Android OTA payload.bin"
+license = "Apache-2.0"
+
+[dependencies]
+sha2 = "0.10"
+sha1 = "0.10"
+blake2 = "0.11"
+bzip2 = "0.6"
+lzma-rs = "0.3"
+brotli-decompressor = "6"
+
+[profile.release]
+opt-level = 3

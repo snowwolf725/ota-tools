@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OTA Extractor</string>
+    <string name="permission_needed">All-files access not granted. Tap to open settings (needed to read archives and write to /sdcard)</string>
+    <string name="start_extract">Start extraction</string>
+    <string name="start_extract_incremental">Start extraction (base first, then incremental)</string>
+    <string name="cancel_extract">Cancel extraction</string>
+    <string name="log_title">Execution log</string>
+    <string name="tab_full">Full package</string>
+    <string name="tab_incremental">Incremental</string>
+    <string name="side_full">Full</string>
+    <string name="side_base">Base</string>
+    <string name="side_incremental">Incr.</string>
+    <string name="pick_full_archive">Choose full package archive</string>
+    <string name="pick_base_archive">Choose base archive</string>
+    <string name="pick_base_folder">Or choose base folder (img)</string>
+    <string name="pick_incremental_archive">Choose incremental archive</string>
+    <string name="no_file_selected">No file selected</string>
+    <string name="no_base_selected">No base selected</string>
+    <string name="no_incremental_selected">No incremental selected</string>
+    <string name="output_dir_label">Output directory (default /sdcard/ota_extractor/&lt;archive name&gt;)</string>
+    <string name="base_output_label">Base image output directory (default /sdcard/ota_extractor/&lt;base name&gt;)</string>
+    <string name="incremental_output_label">Incremental image output directory (default /sdcard/ota_extractor/&lt;incremental name&gt;)</string>
+    <string name="folder_path_failed_log">Could not resolve the selected folder path. Choose a folder on internal storage.</string>
+    <string name="folder_path_failed">Could not resolve folder path</string>
+    <string name="folder_no_img_log">Selected folder %1$s contains no .img files; not used.</string>
+    <string name="folder_no_img">No .img files in folder</string>
+    <string name="folder_name_count">%1$s (folder, %2$d img)</string>
+    <string name="folder_mode_log">Base switched to folder %1$s (%2$d img); base extraction will be skipped.</string>
+    <string name="file_path_failed_log">Could not resolve the selected file path (%1$s). Put the archive on internal storage and pick it again.</string>
+    <string name="file_path_failed">Could not resolve file path</string>
+    <string name="pick_full_first">Choose a full package archive first</string>
+    <string name="output_empty">Output directory must not be empty</string>
+    <string name="incremental_output_empty">Incremental output directory must not be empty</string>
+    <string name="pick_base_incremental_first">Choose the base (archive or folder) and incremental archive first</string>
+    <string name="same_output_log">Base and incremental output directories are the same; base will go to %1$s</string>
+    <string name="step_full">Full package extraction</string>
+    <string name="step_base">Extract base package</string>
+    <string name="step_incremental">Apply incremental package</string>
+    <string name="already_running">Extraction already in progress</string>
+    <string name="grant_permission_first">Grant all-files access first</string>
+    <string name="cancelled_by_user">Cancelled by user, stopping…</string>
+    <string name="already_running_ignore">Extraction already in progress; ignoring new request.</string>
+    <string name="extracting">OTA extraction in progress…</string>
+    <string name="cancelled">Cancelled</string>
+    <string name="all_done">All done. Images written to %1$s</string>
+    <string name="failed">Failed: %1$s</string>
+    <string name="log_archive">Archive: %1$s</string>
+    <string name="file_not_found">File not found: %1$s</string>
+    <string name="mkdir_failed">Could not create output directory: %1$s (check all-files access)</string>
+    <string name="log_output_dir">Output directory: %1$s</string>
+    <string name="log_base_dir">Base image directory: %1$s</string>
+    <string name="log_raw_payload">File is payload.bin itself, offset=0</string>
+    <string name="log_payload_stored">Found %1$s in archive (stored, offset=%2$d, size %3$d bytes)</string>
+    <string name="log_payload_deflated">Found %1$s in archive (compression method %2$d); extracting payload.bin to a temp file…</string>
+    <string name="log_extracted_mb">  Extracted %1$d MB</string>
+    <string name="log_payload_extracted">payload.bin extracted (%1$d bytes)</string>
+    <string name="binary_not_found">Bundled ota_extractor binary not found: %1$s</string>
+    <string name="log_run">Run: %1$s</string>
+    <string name="step_failed">%1$s failed (ota_extractor exit code %2$d)</string>
+    <string name="step_done">%1$s done.</string>
+    <string name="no_img_output">(No .img files in output directory)</string>
+    <string name="produced_images">Produced images (%1$d):</string>
+    <string name="channel_name">OTA extraction</string>
+</resources>
